@@ -55,5 +55,5 @@ Una vez desplegado, el estado del sistema puede verificarse mediante:
 
 * Logs: Utiliza `docker compose logs -f api` para supervisar eventos en el backend.
 
-* Sentry Dashboard: Para rastrear excepciones y rendimiento (tracing) tanto en el cliente como en el servidor.
+* Sentry Dashboard: Para rastrear excepciones y rendimiento (tracing) tanto en el cliente como en el servidor. _(Actualmente en desarrollo)_
 
