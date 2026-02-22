@@ -1,5 +1,4 @@
 # 📬 Contacto
-
 Si tienes alguna duda, sugerencia o quieres colaborar con el proyecto, puedes encontrarnos a través de los siguientes canales:
 ---
 ### 📧 Correo Electrónico
