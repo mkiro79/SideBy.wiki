@@ -32,7 +32,6 @@
 ---
 
 ### 📬 Soporte
-* [Preguntas Frecuentes (FAQ)](FAQ)
 * [Contacto](Contacto)
 
 ---
