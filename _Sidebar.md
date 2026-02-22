@@ -17,17 +17,17 @@
 
 ---
 
-### 🤝 Colaboración
-* [Cómo Contribuir](Contribucion)
-* [Guía de Estilo de Código](Estilo-Codigo)
-* [Reportar un Bug](Reportar-Error)
-
----
-
 ### 📦 Despliegue
 * [Configuración de Entorno](Configuracion-Env)
 * [Docker & Contenedores](Docker)
 * [Manual de Deploy](Deployment)
+
+---
+
+### 🤝 Colaboración
+* [Cómo Contribuir](Contribucion)
+* [Guía de Estilo de Código](Estilo-Codigo)
+* [Reportar un Bug](Reportar-Error)
 
 ---
 
