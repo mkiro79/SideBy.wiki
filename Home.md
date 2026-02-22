@@ -1,5 +1,5 @@
 
-# 🚀 Bienvenido a la Wiki de SideBy
+#  <img width="40" height="40" alt="logo sideby" src="https://github.com/user-attachments/assets/304debf3-0c23-4daf-beed-7e3139a5ac64" /> Bienvenido a la Wiki de SideBy 
 
 ¡Hola! Estás en el corazón documental de **SideBy**. Este espacio está diseñado para servir como la fuente única de verdad para desarrolladores, colaboradores y curiosos que quieran entender cómo funciona este proyecto por dentro.
 
@@ -7,7 +7,7 @@
 
 ## 💡 ¿Qué es SideBy?
 
-**SideBy** es un Micro-SaaS de analítica comparativa diseñado para transformar la complejidad de los datos en decisiones estratégicas inmediatas. Su propósito fundamental es eliminar la fricción técnica del análisis de datos, permitiendo que cualquier usuario visualice el rendimiento de su negocio comparando dos periodos temporales de forma instantánea.
+**SideBy** es un Micro-SaaS de **analítica comparativa** diseñado para transformar la complejidad de los datos en decisiones estratégicas inmediatas. Su propósito fundamental es eliminar la fricción técnica del análisis de datos, permitiendo que cualquier usuario visualice el rendimiento de su negocio comparando dos periodos temporales de forma instantánea.
 
 **El Diferencial**: La Regla de los 3 Pasos
 A diferencia de las plataformas de BI (Business Intelligence) tradicionales que requieren configuraciones densas, **SideBy **se distingue por su agilidad extrema. Su flujo de trabajo optimizado permite obtener respuestas **en solo tres pasos**:
