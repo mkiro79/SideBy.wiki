@@ -32,7 +32,7 @@ JWT_SECRET=tu_secreto_aleatorio_y_seguro
 GOOGLE_CLIENT_ID=tu_google_client_id_aca
 
 # Configuración de Seed (Usuario Administrador inicial)
-SEED_ADMIN_EMAIL=admin@sideby.com
+SEED_ADMIN_EMAIL=ejemplo@dominio.com
 SEED_ADMIN_PASSWORD=admin_password_segura
 SEED_ADMIN_NAME="Administrador SideBy"
 
