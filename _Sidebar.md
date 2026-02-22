@@ -15,6 +15,7 @@
 * [Estructura de Carpetas](Estructura-Proyecto)
 * [Guía de API](API-Docs)
 * [Base de Datos](Esquema-DB)
+* [Diagramas de Secuencia](Diagramas-Secuencia)
 
 ---
 
