@@ -51,9 +51,9 @@ Al desplegar, es vital asegurar que el entorno de producción tenga configuradas
 ## 📈 Estrategia de Monitoreo
 Una vez desplegado, el estado del sistema puede verificarse mediante:
 
-* Health Check: Endpoint GET /health para monitoreo de uptime.
+* Health Check: Endpoint `GET /health` para monitoreo de uptime.
 
-* Logs: Utiliza docker compose logs -f api para supervisar eventos en el backend.
+* Logs: Utiliza `docker compose logs -f api` para supervisar eventos en el backend.
 
 * Sentry Dashboard: Para rastrear excepciones y rendimiento (tracing) tanto en el cliente como en el servidor.
 
