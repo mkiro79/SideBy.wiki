@@ -36,7 +36,7 @@ El proyecto está construido utilizando las siguientes tecnologías:
 * **Frontend:** [Ej: React / Vue / Next.js]
 * **Backend:** [Ej: Node.js / Python / Go]
 * **Base de Datos:** [Ej: PostgreSQL / MongoDB]
-* **Despliegue:** [Ej: Docker / Vercel]
+* **Despliegue:** [Ej: Docker / Vercel / Railway]
 
 ---
 
