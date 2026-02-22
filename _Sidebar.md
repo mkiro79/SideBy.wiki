@@ -6,6 +6,7 @@
 * [Introducción](Introduccion)
 * [Primeros Pasos](Primeros-Pasos)
 * [Requisitos del Sistema](Requisitos)
+* [Configuración de Features](Configuracion-de-Funcionalidades)
 
 ---
 
