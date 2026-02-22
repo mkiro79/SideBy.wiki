@@ -13,3 +13,19 @@ Esta guía te ayudará a tener una instancia local de SideBy funcionando en minu
    ```bash
    git clone [https://github.com/mkiro79/SideBy.git](https://github.com/mkiro79/SideBy.git)
    cd SideBy
+2. **Instalar dependencias del Monorepo:**
+   ```bash
+   npm install
+## 🗃️ Configurar Entorno:
+Copia los archivos de ejemplo y rellena tus credenciales (especialmente las de Google OAuth):
+
+./.env
+./solution-sideby/apps/api/.env
+./solution-sideby/apps/client/.env
+
+
+## 🚀 Levantar el proyecto (Recomendado):
+Si usas Windows, ejecuta el script automatizado:
+```bash
+.\start-app.ps1
+Esto levantará el cliente (5173), la API (3000), MongoDB y Ollama vía Docker.
