@@ -26,9 +26,10 @@ Copia los archivos de ejemplo y rellena tus credenciales (especialmente las de G
 
 ## 🚀 Levantar el proyecto (Recomendado):
 Si usas Windows, ejecuta el script automatizado:
-```bash
-.\start-app.ps1
-Esto levantará el cliente (5173), la API (3000), MongoDB y Ollama vía Docker.
+   ```bash
+   .\start-app.ps1
+```
+**Esto levantará el cliente (5173), la API (3000), MongoDB y Ollama vía Docker.**
 
 ## 🔑 Acceso Inicial
 Una vez levantado, el script de seed creará un usuario administrador si configuraste las variables SEED_ADMIN_* en la API.
