@@ -11,7 +11,7 @@ Para errores técnicos o solicitudes de funciones, la mejor vía es abrir un **I
 ---
 
 ### 🐦 Redes Sociales
-* **LinkedIn**: [Tu Nombre/Proyecto](https://www.linkedin.com/in/maribel-quiros-c/)
+* **LinkedIn**: [Maribel PM & IA Software Engineer](https://www.linkedin.com/in/maribel-quiros-c/)
 
 ---
 [⬅️ Volver al Inicio](Home) | [❓ FAQ](FAQ)
