@@ -19,9 +19,9 @@ Esta guía te ayudará a tener una instancia local de SideBy funcionando en minu
 ## 🗃️ Configurar Entorno:
 Copia los archivos de ejemplo y rellena tus credenciales (especialmente las de Google OAuth):
 
-./.env
-./solution-sideby/apps/api/.env
-./solution-sideby/apps/client/.env
+* `./.env`
+* `./solution-sideby/apps/api/.env`
+* `./solution-sideby/apps/client/.env`
 
 
 ## 🚀 Levantar el proyecto (Recomendado):
@@ -33,4 +33,4 @@ Si usas Windows, ejecuta el script automatizado:
 
 ## 🔑 Acceso Inicial
 Una vez levantado, el script de seed creará un usuario administrador si configuraste las variables SEED_ADMIN_* en la API.
-** El acceso esta actualmente en desarrollo
+_** El acceso esta actualmente en desarrollo_
