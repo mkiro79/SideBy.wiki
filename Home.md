@@ -43,7 +43,7 @@ El proyecto está construido utilizando las siguientes tecnologías:
 ## 📬 Contacto y Soporte
 
 Si encuentras algún error o tienes una sugerencia brillante:
-1. Revisa la sección de [Issues](https://github.com/tu-usuario/sideby/issues).
+1. Revisa la sección de [Issues](https://github.com/mkiro79/SideBy/issues).
 2. Abre un nuevo reporte si no existe uno previo.
 3. ¡Únete a nuestras discusiones en el repositorio!
 
