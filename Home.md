@@ -7,7 +7,7 @@
 
 ## 💡 ¿Qué es SideBy?
 
-**SideBy** es una herramienta diseñada para [insertar aquí el propósito principal, ej: mejorar la productividad mediante la comparación visual de datos]. Buscamos ofrecer una experiencia fluida, intuitiva y, sobre todo, eficiente.
+**SideBy** es un mini saas diseñado para comparar datos entre periodos y convertir datos en decisiones rápidas mediante visualización analítica y soporte de insights automáticos integrando la IA en el resumen. Lo que diferencia SideBy de otras herramientas es la facilidad de uso para comparar datos en dos periodos diferentes en 3 pasos.
 
 ### 🎯 Objetivos del Proyecto
 * **Simplicidad:** Interfaz limpia y sin distracciones.
@@ -25,7 +25,6 @@ Para facilitar tu recorrido por la documentación, hemos dividido la Wiki en las
 | 🚀 **Primeros Pasos** | Guía de instalación y configuración del entorno. |
 | 🏗️ **Arquitectura** | Diagramas y flujo de datos del sistema. |
 | 🧩 **Componentes** | Documentación técnica de los módulos principales. |
-| 🤝 **Contribución** | Cómo puedes ayudarnos a mejorar SideBy. |
 
 ---
 
