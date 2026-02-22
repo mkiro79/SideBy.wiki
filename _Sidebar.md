@@ -1,4 +1,4 @@
-### 🚀 [Inicio](Home)
+### <img width="30" height="30" alt="logo sideby" src="https://github.com/user-attachments/assets/304debf3-0c23-4daf-beed-7e3139a5ac64" /> [SideBy Home](Home)
 
 ---
 
