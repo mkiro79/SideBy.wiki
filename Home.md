@@ -10,7 +10,7 @@
 **SideBy** es un Micro-SaaS de **analítica comparativa** diseñado para transformar la complejidad de los datos en decisiones estratégicas inmediatas. Su propósito fundamental es eliminar la fricción técnica del análisis de datos, permitiendo que cualquier usuario visualice el rendimiento de su negocio comparando dos periodos temporales de forma instantánea.
 
 **El Diferencial**: La Regla de los 3 Pasos
-A diferencia de las plataformas de BI (Business Intelligence) tradicionales que requieren configuraciones densas, **SideBy **se distingue por su agilidad extrema. Su flujo de trabajo optimizado permite obtener respuestas **en solo tres pasos**:
+A diferencia de las plataformas de BI (Business Intelligence) tradicionales que requieren configuraciones densas, **SideBy ** se distingue por su agilidad extrema. Su flujo de trabajo optimizado permite obtener respuestas **en solo tres pasos**:
 
 * Conexión/Carga de datos.
 * Selección de los kpis y dimensiones a analizar.
