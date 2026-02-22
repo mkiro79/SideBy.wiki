@@ -52,4 +52,4 @@ Ejecutar tests: Comprueba si el error rompe alguna prueba existente:
 ```
 
 ##🚀 ¿Qué pasa después?
-Una vez reportado, el equipo asignará una etiqueta de prioridad (bug, critical, ui/ux) y comenzará el proceso de corrección siguiendo el flujo de [Estilo de Código](wiki/Estilo-Codigo) y [Manual de Deploy](wiki/Deployment).
+Una vez reportado, el equipo asignará una etiqueta de prioridad (bug, critical, ui/ux) y comenzará el proceso de corrección siguiendo el flujo de [Estilo de Código](Estilo-Codigo) y [Manual de Deploy](Deployment).
