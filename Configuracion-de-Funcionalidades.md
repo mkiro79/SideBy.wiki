@@ -33,7 +33,7 @@ Frontend feature flags are managed in **[`apps/client/src/config/features.ts`](.
 | **INSIGHTS_LLM_BASE_URL** | `http://localhost:11434/v1` | LLM endpoint URL | - |
 | **INSIGHTS_LLM_MODEL** | `gemma2:9b` | Model name (alt: `qwen2.5:7b-instruct`) | - |
 | **INSIGHTS_LLM_API_KEY** | `ollama` | API key/authentication | - |
-| **INSIGHTS_LLM_TIMEOUT_MS** | `120000` | Request timeout in milliseconds. It's an asyn operation | - |
+| **INSIGHTS_LLM_TIMEOUT_MS** | `120000` | Request timeout in milliseconds. It's an async operation | - |
 | **INSIGHTS_LLM_PROMPT_VERSION** | `v1` | Prompt template version | [insights.controller.ts](../solution-sideby/apps/api/src/modules/insights/presentation/insights.controller.ts) |
 
 ### Insights Caching
