@@ -7,9 +7,15 @@
 
 ## 💡 ¿Qué es SideBy?
 
-**SideBy** es un mini saas diseñado para comparar datos entre periodos y convertir datos en decisiones rápidas mediante visualización analítica y soporte de insights automáticos integrando la IA en el resumen. 
-Lo que diferencia SideBy de otras herramientas es la facilidad de uso para comparar datos en dos periodos diferentes en 3 sencillos pasos.
+**SideBy** es un Micro-SaaS de analítica comparativa diseñado para transformar la complejidad de los datos en decisiones estratégicas inmediatas. Su propósito fundamental es eliminar la fricción técnica del análisis de datos, permitiendo que cualquier usuario visualice el rendimiento de su negocio comparando dos periodos temporales de forma instantánea.
 
+**El Diferencial**: La Regla de los 3 Pasos
+A diferencia de las plataformas de BI (Business Intelligence) tradicionales que requieren configuraciones densas, **SideBy **se distingue por su agilidad extrema. Su flujo de trabajo optimizado permite obtener respuestas **en solo tres pasos**:
+
+* Conexión/Carga de datos.
+* Selección de los kpis y dimensiones a analizar.
+* Generación automática de visualizaciones e insights.
+---
 ### 🎯 Objetivos del Proyecto
 * **Simplicidad:** Interfaz limpia y sin distracciones.
 * **Rendimiento:** Optimización de recursos en cada proceso.
