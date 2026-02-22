@@ -27,12 +27,13 @@ A diferencia de las plataformas de BI (Business Intelligence) tradicionales que 
 
 Para facilitar tu recorrido por la documentación, hemos dividido la Wiki en las siguientes secciones:
 
-| 📖 Documentación General | 🛠️ Guía Técnica | 📦 Despliegue |
-| :--- | :--- | :--- |
-| [Introducción](Introduccion) | [Arquitectura](Arquitectura) | [Configuración de Env](Configuracion-Env) |
-| [Primeros Pasos](Primeros-Pasos) | [Estructura de Carpetas](Estructura-Proyecto) | [Docker & Contenedores](Docker) |
-| [Requisitos del Sistema](Requisitos) | [Guía de API](API-Docs) | [Manual de Deploy](Deployment) |
+| 📖 Documentación General | 🛠️ Guía Técnica | 📦 Despliegue |🙍‍♀️🙍 Business Stackeholders |
+| :--- | :--- | :--- | :--- |
+| [Introducción](Introduccion) | [Arquitectura](Arquitectura) | [Configuración de Env](Configuracion-Env) | [Diagramas de Secuencia](Diagramas-Secuencia)|
+| [Primeros Pasos](Primeros-Pasos) | [Estructura de Carpetas](Estructura-Proyecto) | [Docker & Contenedores](Docker) | |
+| [Requisitos del Sistema](Requisitos) | [Guía de API](API-Docs) | [Manual de Deploy](Deployment) | |
 | [Configuración de Features](Configuracion-de-Funcionalidades) | [Base de Datos](Esquema-DB) | |
+
 
 ---
 
