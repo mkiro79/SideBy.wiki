@@ -8,3 +8,19 @@
    npm run lint:api
    npm run lint:client
    .\run-tests.ps1
+4. Haz Push de tu rama y abre un Pull Request.
+
+## 📏 Estándares de Código
+Usamos TypeScript estricto.
+
+Linting: Seguimos las reglas de ESLint configuradas en cada aplicación.
+
+* Usamos TypeScript estricto.
+
+* Linting: Seguimos las reglas de ESLint configuradas en cada aplicación.
+
+* Commits: Recomendamos usar mensajes descriptivos (ej: feat: add ai summarizer).
+
+## 🧪 Testing
+Es obligatorio que las nuevas funcionalidades incluyan tests unitarios o de integración usando Vitest.
+
