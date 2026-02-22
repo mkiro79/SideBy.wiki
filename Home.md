@@ -23,7 +23,7 @@ A diferencia de las plataformas de BI (Business Intelligence) tradicionales que 
 
 ---
 
-## 🛠️ Guía de Navegación
+## 📚 Guía de Navegación
 
 Para facilitar tu recorrido por la documentación, hemos dividido la Wiki en las siguientes secciones:
 
