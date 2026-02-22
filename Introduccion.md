@@ -4,7 +4,7 @@
 
 ## 🌟 Valor Añadido
 A diferencia de herramientas de BI genéricas, SideBy se especializa en la **comparación directa**:
-* **Normalización Automática:** Unifica fuentes de datos con estructuras distintas mediante un wizard de mapeo inteligente.
+* **Normalización Automática:** Unifica fuentes de datos con la misma estructura pero diferente información mediante un wizard de mapeo inteligente. Te clasifica los KPIS de las Categóricas
 * **Análisis Temporal:** Compara fácilmente el "Periodo Actual" vs "Periodo Anterior".
 * **AI Insights:** Genera resúmenes ejecutivos y detecta anomalías automáticamente usando modelos de lenguaje (LLM) o motores de reglas.
 
