@@ -15,7 +15,6 @@
 * [Estructura de Carpetas](Estructura-Proyecto)
 * [Guía de API](API-Docs)
 * [Base de Datos](Esquema-DB)
-* [Diagramas de Secuencia](Diagramas-Secuencia)
 
 ---
 
@@ -23,6 +22,11 @@
 * [Configuración de Entorno](Configuracion-Env)
 * [Docker & Contenedores](Docker)
 * [Manual de Deploy](Deployment)
+
+---
+
+### 🙍‍♀️🙍 Business Stackeholders
+* [Diagramas de Secuencia](Diagramas-Secuencia)
 
 ---
 
