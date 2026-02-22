@@ -11,9 +11,6 @@
 4. Haz Push de tu rama y abre un Pull Request.
 
 ## 📏 Estándares de Código
-Usamos TypeScript estricto.
-
-Linting: Seguimos las reglas de ESLint configuradas en cada aplicación.
 
 * Usamos TypeScript estricto.
 
